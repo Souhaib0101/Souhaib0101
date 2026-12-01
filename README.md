@@ -43,11 +43,9 @@ Currently seeking a **4–6 month graduation internship starting February 2027.*
 </p>
 
 ![SQL](https://img.shields.io/badge/SQL-334155?style=flat-square)
-![Visual Basic](https://img.shields.io/badge/Visual_Basic-512BD4?style=flat-square)
-![VBA](https://img.shields.io/badge/VBA-217346?style=flat-square)
 
-Java · Python · JavaScript · TypeScript · PHP · SQL · Bash · Visual Basic · VBA
 
+Java · Python · JavaScript · TypeScript · PHP · SQL · Bash
 ---
 
 <!-- BACKEND -->
