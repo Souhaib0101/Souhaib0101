@@ -357,15 +357,40 @@ My technical stack reflects practical experience, academic knowledge and continu
 
 ---
 
-<!-- GITHUB STATISTICS -->
 
-# GitHub Activity
+## GitHub Statistics
 
+<div align="center">
 
+<img width="85%" src="https://github-stats-extended.vercel.app/api?username=Souhaib0101&show_icons=true&theme=github_dark&hide_border=true" alt="GitHub Statistics"/>
 
-<img width="85%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Souhaib0101&layout=compact&langs_count=8&hide_border=true&bg_color=0D1117&title_color=58A6FF&text_color=C9D1D9" alt="Most Used Languages"/>
+<br><br>
 
+<img width="85%" src="https://github-stats-extended.vercel.app/api/top-langs?username=Souhaib0101&layout=compact&theme=github_dark&hide_border=true&langs_count=8" alt="Most Used Languages"/>
 
+<br><br>
+
+<img width="85%" src="https://streak-stats.demolab.com/?user=Souhaib0101&theme=github-dark-blue&hide_border=true" alt="GitHub Streak"/>
+
+</div>
+
+---
+
+## Contribution Activity
+
+<div align="center">
+
+<img width="100%" src="https://ghchart.rshah.org/2563EB/Souhaib0101" alt="GitHub Contributions"/>
+
+</div>
+
+<div align="center">
+
+[View my GitHub activity](https://github.com/Souhaib0101)
+
+</div>
+
+---
 
 
 ---
