@@ -361,27 +361,12 @@ My technical stack reflects practical experience, academic knowledge and continu
 
 # GitHub Activity
 
-<div align="center">
 
-<img width="85%" src="https://github-readme-stats.vercel.app/api?username=Souhaib0101&show_icons=true&hide_border=true&bg_color=0D1117&title_color=58A6FF&text_color=C9D1D9&icon_color=58A6FF&rank_icon=github" alt="GitHub Statistics"/>
-
-<br><br>
 
 <img width="85%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Souhaib0101&layout=compact&langs_count=8&hide_border=true&bg_color=0D1117&title_color=58A6FF&text_color=C9D1D9" alt="Most Used Languages"/>
 
-<br><br>
 
-<img width="85%" src="https://streak-stats.demolab.com?user=Souhaib0101&theme=github-dark-blue&hide_border=true" alt="GitHub Streak"/>
 
-</div>
-
-## Contribution Activity
-
-<div align="center">
-
-<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=Souhaib0101&bg_color=0D1117&color=58A6FF&line=2563EB&point=FFFFFF&area=true&hide_border=true&hide_title=true" alt="Contribution Activity"/>
-
-</div>
 
 ---
 
