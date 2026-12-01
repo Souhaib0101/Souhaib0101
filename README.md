@@ -1,371 +1,299 @@
 
 <div align="center">
 
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,100:2563EB&height=150&section=header" width="100%"/>
+
 # Souhaib Montaki
 
-**Software Engineering & Digital Solutions**
+<a href="https://github.com/Souhaib0101">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=30&duration=3500&pause=1500&color=58A6FF&center=true&vCenter=true&width=650&height=65&lines=Software+%26+AI+Engineer" alt="Software & AI Engineer"/>
+</a>
 
-Final-year Engineering Student · ENSET Mohammedia  
+Final-year Engineering Student at ENSET Mohammedia
+
 Casablanca, Morocco
 
-[LinkedIn](https://www.linkedin.com/in/souhaib-montaki-a24a572ba/) ·
-[Email](mailto:souhaib.montaki@gmail.com) ·
-[Repositories](https://github.com/Souhaib0101?tab=repositories)
-
-<br>
-
-![Availability](https://img.shields.io/badge/Available_for_PFE-February_2027-238636?style=flat-square)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/souhaib-montaki-a24a572ba/)
+[![Email](https://img.shields.io/badge/Email-24292F?style=for-the-badge&logo=gmail&logoColor=white)](mailto:souhaib.montaki@gmail.com)
+[![GitHub](https://img.shields.io/badge/GitHub-24292F?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Souhaib0101)
 
 </div>
 
 ---
 
-## About
+## About Me
 
-I am a final-year Software Engineering student at ENSET Mohammedia, with experience in developing business applications, distributed systems and web platforms.
+Final-year Software Engineering student with a strong interest in software architecture, artificial intelligence and distributed systems.
 
-Through my internships and academic projects, I have worked on business process automation, financial management, e-commerce and AI integration.
-
-My technical interests extend to artificial intelligence, software architecture, cloud infrastructure, cybersecurity and information systems governance.
+My work focuses on developing software solutions, integrating intelligent systems and exploring modern approaches to application development, cloud infrastructure and information systems.
 
 Currently seeking a **4–6 month graduation internship starting February 2027.**
 
 ---
 
-## Technical Expertise
+# Technical Stack
 
-<table>
-<tr>
-<td width="50%" valign="top">
+## 01 — Programming Languages
 
-### Software Engineering
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=java,python,js,ts,php,bash&theme=dark"/>
+</p>
 
-<img src="https://skillicons.dev/icons?i=java,python,js,ts,php&theme=dark" />
+`Java` `Python` `JavaScript` `TypeScript` `PHP` `SQL` `Bash` `Visual Basic` `VBA`
 
-<br>
+---
 
-**Backend**
+## 02 — Backend Development
 
-Spring Boot · Spring Cloud · Java EE  
-Django · Express.js · FastAPI  
-JPA · Hibernate
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=spring,django,nodejs,express,fastapi,hibernate,maven&theme=dark"/>
+</p>
 
-**Frontend**
+| Domain | Technologies |
+| :--- | :--- |
+| Java Ecosystem | Java EE, Spring Boot, Spring Cloud |
+| Python Ecosystem | Django, FastAPI |
+| JavaScript Ecosystem | Node.js, Express.js |
+| Persistence | JPA, Hibernate |
+| Distributed Systems | Spring Cloud Gateway, Resilience4j |
+| Build Tools | Maven |
 
-React · Angular · Next.js  
-HTML · CSS · Tailwind CSS  
-Bootstrap · Material UI
+---
 
-**Architecture**
+## 03 — Frontend Development
 
-Microservices · Event-Driven Architecture  
-CQRS · Event Sourcing · Kafka  
-REST · GraphQL · gRPC · SOAP
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=react,angular,nextjs,html,css,tailwind,bootstrap,materialui&theme=dark"/>
+</p>
 
-</td>
-<td width="50%" valign="top">
+| Domain | Technologies |
+| :--- | :--- |
+| Frameworks & Libraries | React, Angular, Next.js |
+| Web Technologies | HTML5, CSS3, JavaScript, TypeScript |
+| UI Libraries | Tailwind CSS, Bootstrap, Material UI |
 
-### Artificial Intelligence & Data
+---
 
-<img src="https://skillicons.dev/icons?i=python&theme=dark" />
+## 04 — Artificial Intelligence & Data
 
-<br>
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=python&theme=dark"/>
+  <img height="48" src="https://cdn.simpleicons.org/streamlit/FF4B4B"/>
+  <img height="48" src="https://cdn.simpleicons.org/fastapi/009688"/>
+</p>
 
 **Machine Learning**
 
-Regression · Classification · Clustering
+`Linear Regression` `Logistic Regression` `Classification` `Clustering`
 
 **Deep Learning**
 
-ANN · CNN · RNN · LSTM
+`ANN` `CNN` `RNN` `LSTM`
 
-**Natural Language Processing**
+**Natural Language Processing & Generative AI**
 
-NLP · Transformers · LLMs · RAG
+`NLP` `Transformers` `Attention Mechanisms` `LLMs` `RAG`
 
 **Optimization**
 
-Gradient Descent · Backpropagation  
-Genetic Algorithms · Loss Functions
+`Gradient Descent` `Backpropagation` `Genetic Algorithms` `Loss Functions`
 
-**Applications & Analytics**
+**AI Applications & Data Analysis**
 
-Streamlit · FastAPI · Power BI · Excel
+`Streamlit` `FastAPI` `Power BI` `Excel`
 
-</td>
-</tr>
+---
 
-<tr>
-<td width="50%" valign="top">
+## 05 — Software Architecture & Distributed Systems
 
-### DevOps & Cloud
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=kafka,spring,docker&theme=dark"/>
+</p>
 
-<img src="https://skillicons.dev/icons?i=docker,kubernetes,jenkins,githubactions,aws&theme=dark" />
+| Domain | Concepts |
+| :--- | :--- |
+| Architecture | Microservices, Monolithic Architecture |
+| Distributed Systems | Event-Driven Architecture, CQRS, Event Sourcing |
+| Messaging | Apache Kafka |
+| Resilience | Circuit Breaker, Resilience4j |
+| API Gateway | Spring Cloud Gateway |
+| API Technologies | REST, GraphQL, gRPC, SOAP |
+| Data Exchange | JSON, XML |
 
-<br>
+---
 
-**Infrastructure**
+## 06 — Databases & Data Management
 
-Docker · Docker Compose  
-Kubernetes · AWS EC2
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=postgres,mysql,mongodb,redis&theme=dark"/>
+</p>
 
-**CI/CD**
+![Oracle](https://img.shields.io/badge/Oracle-F80000?style=flat-square&logo=oracle&logoColor=white)
+![SQL Server](https://img.shields.io/badge/Microsoft_SQL_Server-CC2927?style=flat-square)
 
-Jenkins · GitHub Actions · GitLab CI/CD
+| Domain | Technologies |
+| :--- | :--- |
+| Relational Databases | PostgreSQL, MySQL, Oracle, SQL Server |
+| NoSQL Databases | MongoDB, Redis |
+| Database Programming | SQL, PL/SQL, T-SQL |
+| Data Modeling | MERISE, Relational Modeling |
 
-**Systems & Networks**
+---
 
-Linux · Bash · SSH  
-TCP/IP · DNS · DHCP · VPN  
-HTTP · HTTPS
+## 07 — DevOps & Cloud Computing
 
-</td>
-<td width="50%" valign="top">
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=docker,kubernetes,jenkins,githubactions,gitlab,aws,linux,bash&theme=dark"/>
+</p>
 
-### Databases & Information Systems
+| Domain | Technologies |
+| :--- | :--- |
+| Containerization | Docker, Docker Compose |
+| Orchestration | Kubernetes |
+| CI/CD | Jenkins, GitHub Actions, GitLab CI/CD |
+| Cloud Computing | AWS, EC2 |
+| Operating Systems | Linux, Windows |
+| Automation | Bash, Shell Scripting |
+| Version Control | Git, GitHub |
 
-<img src="https://skillicons.dev/icons?i=postgres,mysql,mongodb,redis&theme=dark" />
+---
 
-<br>
+## 08 — Systems & Networking
 
-**Relational Databases**
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=linux,bash,windows&theme=dark"/>
+</p>
 
-PostgreSQL · MySQL · Oracle · SQL Server
+**Networking Protocols**
 
-**NoSQL**
+`TCP/IP` `DNS` `DHCP` `HTTP` `HTTPS` `SSH`
 
-MongoDB · Redis
+**Network Infrastructure**
 
-**Database Programming**
+`VPN` `Client-Server Architecture` `Network Fundamentals`
 
-SQL · PL/SQL · T-SQL
+**System Administration**
 
-**Business Information Systems**
+`Linux` `Windows` `Command-Line Interfaces` `Shell Scripting`
 
-Odoo · ERP Fundamentals  
-Business Process Modeling  
-Financial & Operational Management
+---
 
-</td>
-</tr>
+## 09 — Cybersecurity & Identity Management
 
-<tr>
-<td width="50%" valign="top">
+<p align="left">
+  <img height="48" src="https://cdn.simpleicons.org/keycloak/4D4D4D"/>
+  <img height="48" src="https://cdn.simpleicons.org/jsonwebtokens/8B5CF6"/>
+  <img height="48" src="https://cdn.simpleicons.org/owasp/58A6FF"/>
+</p>
 
-### Cybersecurity & IT Governance
+| Domain | Concepts & Technologies |
+| :--- | :--- |
+| Security Fundamentals | Confidentiality, Integrity, Availability |
+| Identity Management | IAM, Keycloak |
+| Authentication | OAuth 2.0, JWT |
+| Authorization | RBAC, Access Control |
+| Application Security | OWASP Top 10 |
+| Secure Communication | HTTPS, SSH |
 
-**Application Security**
+---
 
-IAM · OAuth 2.0 · JWT  
-Keycloak · RBAC · OWASP Top 10
+## 10 — IT Governance, Risk & Compliance
 
-**Security Fundamentals**
+![ISO 27001](https://img.shields.io/badge/ISO%2FIEC_27001-24292F?style=for-the-badge)
+![COBIT](https://img.shields.io/badge/COBIT-24292F?style=for-the-badge)
+![ITIL](https://img.shields.io/badge/ITIL-24292F?style=for-the-badge)
+![GDPR](https://img.shields.io/badge/GDPR-24292F?style=for-the-badge)
 
-Confidentiality · Integrity · Availability
+| Domain | Frameworks & Concepts |
+| :--- | :--- |
+| Information Security | ISO/IEC 27001, ISO/IEC 27002, ISMS |
+| IT Governance | COBIT, ITIL |
+| IT Audit | ITGC, Internal Controls |
+| Risk Management | IT Risk Assessment, Risk Mitigation |
+| Access Governance | Segregation of Duties (SoD) |
+| Data Protection | GDPR, Moroccan Law 09-08 |
 
-**Governance & Compliance**
+---
 
-ISO/IEC 27001 · ISO/IEC 27002  
-ISMS · COBIT · ITIL  
-ITGC · SoD · IT Risk Management  
-GDPR · Moroccan Law 09-08
+## 11 — ERP & Business Information Systems
 
-</td>
-<td width="50%" valign="top">
+![Odoo](https://img.shields.io/badge/Odoo-714B67?style=for-the-badge&logo=odoo&logoColor=white)
+![Power BI](https://img.shields.io/badge/Power_BI-F2C811?style=for-the-badge&logoColor=black)
+![Excel](https://img.shields.io/badge/Microsoft_Excel-217346?style=for-the-badge&logoColor=white)
 
-### Engineering Practices
+**Enterprise Systems**
 
-<img src="https://skillicons.dev/icons?i=git,github,postman,maven,idea&theme=dark" />
+`ERP Fundamentals` `Odoo` `Business Processes`
 
-<br>
+**Business Management**
 
-**Software Design**
+`Invoicing` `Inventory Management` `Financial Monitoring` `Accounting Workflows`
 
-OOP · SOLID · Clean Code  
-Design Patterns · UML · MERISE
+**Business Intelligence**
 
-**Computer Science**
+`Power BI` `Excel` `Data Analysis` `Dashboards` `KPIs`
 
-Algorithms · Data Structures  
-Unit Testing · JUnit
+---
 
-**Project Management**
+## 12 — Software Engineering Principles
 
-Agile · Scrum · Kanban  
-Jira · Trello
+| Domain | Concepts |
+| :--- | :--- |
+| Programming Paradigms | Object-Oriented Programming |
+| Design Principles | SOLID, Clean Code |
+| Design Patterns | Creational, Structural, Behavioral |
+| Software Modeling | UML, MERISE |
+| Computer Science | Algorithms, Data Structures |
+| Software Testing | Unit Testing, JUnit |
+| Development Methods | Agile, Scrum, Kanban |
 
-</td>
-</tr>
-</table>
+---
+
+## 13 — Development Tools
+
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=git,github,gitlab,postman,idea,vscode,maven&theme=dark"/>
+</p>
+
+![Jira](https://img.shields.io/badge/Jira-0052CC?style=flat-square&logo=jira&logoColor=white)
+![Trello](https://img.shields.io/badge/Trello-0052CC?style=flat-square&logo=trello&logoColor=white)
 
 <sub>
-Technical stack includes practical experience, academic knowledge and technologies currently being explored.
+The technical stack reflects professional practice, academic knowledge and ongoing learning.
 </sub>
 
 ---
 
-## Professional Experience
-
-### TRADIVIA
-**Full Stack Developer Intern**  
-Casablanca, Morocco | June – August 2026
-
-Developed an import-export management application covering container tracking, invoicing, expense monitoring and recoverable VAT calculations.
-
-Integrated an AI assistant designed to guide users and execute application-related tasks.
-
-`React` `Express.js` `Python` `AI Integration`
-
----
-
-### ROSTOK SARL
-**Software Developer**  
-Fès, Morocco | July – August 2026
-
-Developed a business application for container tracking, invoicing and accounting workflows, including expense management and VAT calculations.
-
-`React` `Express.js` `Python`
-
----
-
-### GOCCIA COFFEE NERA
-**Software Development Intern**  
-Casablanca, Morocco | 2023 – 2025
-
-Completed three internships focused on e-commerce, business management and financial information systems.
-
-| Year | Contribution | Technologies |
-| :--- | :--- | :--- |
-| 2025 | Sales, inventory and invoicing management | Spring Boot, React, PostgreSQL |
-| 2024 | Financial monitoring, receivables, debts and expenses | Django, MySQL, JavaScript |
-| 2023 | E-commerce platform and order management | PHP, MySQL, Bootstrap |
-
----
-
-## Selected Projects
-
-<table>
-<tr>
-<td width="50%" valign="top">
-
-### DMU-Maroc
-
-Digital healthcare platform designed to centralize medical records around a unique patient identifier.
-
-Focus on backend development, data management and secure information sharing.
-
-`Spring Boot` `React`
-
-</td>
-<td width="50%" valign="top">
-
-### DarTaleb
-
-Student accommodation platform designed to facilitate housing searches and rental management in Morocco.
-
-`Spring Boot` `React`
-
-</td>
-</tr>
-
-<tr>
-<td width="50%" valign="top">
-
-### E-Banking Microservices
-
-Distributed banking application exploring microservices, asynchronous communication and event-driven architectures.
-
-`Spring Boot` `Spring Cloud` `Kafka` `Docker`
-
-</td>
-<td width="50%" valign="top">
-
-### Jackdaw
-
-Document automation application for generating reports and Word documents from predefined or customizable templates.
-
-`Python` `Django` `JavaScript` `Tailwind CSS`
-
-</td>
-</tr>
-
-<tr>
-<td colspan="2">
-
-### Software Design Patterns
-
-A collection of practical Java implementations exploring reusable software design principles.
-
-[Observer Pattern](https://github.com/Souhaib0101/Observer-designPattern) ·
-[Decorator Pattern](https://github.com/Souhaib0101/Decorator-DesignPattern)
-
-`Java` `Maven` `OOP` `SOLID`
-
-</td>
-</tr>
-</table>
-
----
-
-## Education
-
-**ENSET Mohammedia**  
-Engineering Degree in Software Engineering  
-2024 — Present
-
-**Brevet de Technicien Supérieur (BTS)**  
-Information Systems Development  
-2022 — 2024
-
----
-
-## Certifications & Training
-
-| Organization | Program |
-| :--- | :--- |
-| Cisco Networking Academy | Python Essentials 1 & 2 |
-| Cisco Networking Academy | CCNA: Introduction to Networks |
-| Cisco Networking Academy | Linux Unhatched |
-| AWS Academy | Cloud Computing Training |
-| CNIL | Data Protection and GDPR |
-
----
-
-## GitHub Activity
+# GitHub Activity
 
 <div align="center">
 
-<img width="49%" src="https://github-readme-stats.vercel.app/api?username=Souhaib0101&show_icons=true&theme=github_dark&hide_border=true&hide_title=true&rank_icon=github" alt="GitHub Statistics" />
-
-<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Souhaib0101&layout=compact&theme=github_dark&hide_border=true&langs_count=8" alt="Programming Languages" />
+<img width="100%" src="https://github-readme-stats.vercel.app/api?username=Souhaib0101&show_icons=true&theme=github_dark&hide_border=true&rank_icon=github" alt="GitHub Statistics"/>
 
 <br>
 
-<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=Souhaib0101&theme=github-dark&hide_border=true&area=true&hide_title=true" alt="Contribution Activity" />
+<img width="100%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Souhaib0101&layout=compact&theme=github_dark&hide_border=true&langs_count=10" alt="Most Used Languages"/>
+
+<br>
+
+<img width="100%" src="https://streak-stats.demolab.com?user=Souhaib0101&theme=github-dark-blue&hide_border=true" alt="GitHub Streak"/>
+
+<br>
+
+<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=Souhaib0101&bg_color=0D1117&color=58A6FF&line=2563EB&point=FFFFFF&area=true&hide_border=true" alt="Contribution Activity"/>
 
 </div>
 
 ---
 
-## Beyond Engineering
-
-Interested in philosophy, literature, chess, problem-solving,
-cinema and cultural discovery.
-
-**Languages:** Arabic (Native) · French (Professional) · English (Professional)
-
----
-
 <div align="center">
 
-**Souhaib Montaki**
+**Software Engineering / Artificial Intelligence / Digital Solutions**
 
-Software Engineering · Artificial Intelligence · Digital Solutions
-
-[LinkedIn](https://www.linkedin.com/in/souhaib-montaki-a24a572ba/) /
-[Email](mailto:souhaib.montaki@gmail.com) /
+[LinkedIn](https://www.linkedin.com/in/souhaib-montaki-a24a572ba/) ·
+[Email](mailto:souhaib.montaki@gmail.com) ·
 [GitHub](https://github.com/Souhaib0101)
 
-<sub>Casablanca, Morocco</sub>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,100:2563EB&height=100&section=footer" width="100%"/>
 
 </div>
